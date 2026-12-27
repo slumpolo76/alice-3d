@@ -1,0 +1,6 @@
+build/
+assets_in/
+src/level.c
+src/level.h
+__pycache__/
+*.gba
